@@ -1,0 +1,17 @@
+{
+ "name": "pose_vitpose",
+ "group": "POSE",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "better than the trivial reference",
+ "metric": "plausible poses",
+ "value": 1.0,
+ "chance": 0.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-16 15:15",
+ "notes": "60 pedestrian boxes from GT masks (>= 60 px); plausible = >= 10 confident keypoints inside the box and nose above the ankles"
+}
